@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <main>
+        <div class="caixa">
+
+            <!-- LOGIN -->
+            <div id="login">
+                <h2>Já tenho conta</h2>
+
+                <form onsubmit="return fazerLogin(event)">
+                    <input type="email" id="emailLogin" placeholder="Email" required><br>
+                    <input type="password" id="senhaLogin" placeholder="Senha" required><br>
+
+                    <button type="submit">Entrar</button>
+                </form>
+
+                <p id="mensagemLogin"></p>
+
+                <p>Não tem conta?</p>
+                <button onclick="mostrarCadastro()">Cadastrar</button>
+            </div>
+
+            <!-- CADASTRO -->
+            <div id="cadastro">
+                <h2>Criar conta</h2>
+
+                <form onsubmit="return fazerCadastro(event)">
+                    <input type="date" id="dataNascimento" required><br>
+                    <input type="email" id="emailCadastro" placeholder="Email" required><br>
+                    <input type="password" id="senhaCadastro" placeholder="Senha" required><br>
+
+                    <button type="submit">Cadastrar</button>
+                </form>
+
+                <p id="mensagemCadastro"></p>
+
+                <p>Já tem conta?</p>
+                <button onclick="mostrarLogin()">Voltar</button>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p><strong>Trabalho: Teletubbies</strong></p>
+        <p>Evelyn Andrade, Gabriela Lima, Enzo Taylor e Thayana Oliveira</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
